@@ -428,6 +428,7 @@ TUIs, CLI tools, and shell integrations for Docker.
 - [Portainer](https://github.com/portainer/portainer) - A lightweight management UI for managing your Docker hosts or Docker Swarm clusters.
 - [Swarmpit](https://github.com/swarmpit/swarmpit) - Swarmpit provides simple and easy to use interface for your Docker Swarm cluster. You can manage your stacks, services, secrets, volumes, networks etc.
 - [usulnet](https://github.com/fr4nsys/usulnet) - A complete and modern Docker management platform designed for sysadmin, devops with enterprise grade tools, cve scanner, ssh, rdp on web and much more.
+- [SpecStream](https://specstream.ai/data) - Live web data engine with 922M+ public entity records, structured datasets, and Web Search / Extract APIs.
 
 ### IDE Integrations
 
